@@ -33,4 +33,18 @@ class CalculatorTest {
     void divideByZeroThrows() {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(1, 0));
     }
+    @Test
+void scoreOfZero() {
+    assertEquals(6, calc.score(0));
+}
+
+@Test
+void scoreOfTwo() {
+    assertEquals(20, calc.score(2));
+}
+
+@Test
+void scoreOfFive() {
+    assertEquals(41, calc.score(5));
+}
 }
